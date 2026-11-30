@@ -3,10 +3,10 @@
 Developer from India building for the web — shipping faster with AI in the loop.
 
 <p>
-  <a href="https://arjunbhandari.me"><img src="https://img.shields.io/badge/Portfolio-000?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/arjun-bhandari-5a2487304"><img src="https://img.shields.io/badge/LinkedIn-000?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/ArjunBh200OK"><img src="https://img.shields.io/badge/X-000?style=flat&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:arjun12345bhandari@gmail.com"><img src="https://img.shields.io/badge/Email-000?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://arjunbhandari.me"><img src="https://api.iconify.design/mdi/web.svg?color=%23888888" width="26" alt="Portfolio" /></a>&nbsp;
+  <a href="https://linkedin.com/in/arjun-bhandari-5a2487304"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%23888888" width="26" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/ArjunBh200OK"><img src="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23888888" width="26" alt="X" /></a>&nbsp;
+  <a href="mailto:arjun12345bhandari@gmail.com"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23888888" width="26" alt="Email" /></a>
 </p>
 
 #### Workflow
