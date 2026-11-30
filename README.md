@@ -13,11 +13,11 @@ Developer from India building for the web — shipping faster with AI in the loo
 
 #### Stack
 
-`TypeScript` `React` `Next.js` `Node.js` `Tailwind CSS` `MongoDB` `SQL`
+`TypeScript` `JavaScript` `Python` `C++` `React` `Next.js` `Node.js` `Express` `Tailwind CSS` `PostgreSQL` `MongoDB` `MySQL` `Redis` `Docker` `DigitalOcean` `AWS` `Vercel` `Git`
 
 #### Stats
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=arjun-bhandari&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=arjun-bhandari&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=arjun-bhandari&show_icons=true&hide_title=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=arjun-bhandari&layout=compact&hide_title=true&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
