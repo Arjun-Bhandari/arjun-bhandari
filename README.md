@@ -2,7 +2,12 @@
 
 Developer from India building for the web — shipping faster with AI in the loop.
 
-[Portfolio](https://arjunbhandari.me) · [LinkedIn](https://linkedin.com/in/arjun-bhandari-5a2487304) · [X](https://x.com/ArjunBh200OK) · [Email](mailto:arjun12345bhandari@gmail.com)
+<p>
+  <a href="https://arjunbhandari.me"><img src="https://img.shields.io/badge/Portfolio-000?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/arjun-bhandari-5a2487304"><img src="https://img.shields.io/badge/LinkedIn-000?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/ArjunBh200OK"><img src="https://img.shields.io/badge/X-000?style=flat&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:arjun12345bhandari@gmail.com"><img src="https://img.shields.io/badge/Email-000?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 #### Workflow
 
